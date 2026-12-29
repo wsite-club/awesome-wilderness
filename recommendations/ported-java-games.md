@@ -1,6 +1,6 @@
 # 作品推荐或纠错 · Recommendation or correction
 
-- 名称 / Name：移植游戏（Ported games）
+- 名称 / Name：按键时代（Keypad Era）
 - 原站网址 / Original URL：https://xianliflc.github.io/java_port_games/
 - 分类 / Category：网页游戏
 - 简介 / Description：老 Java 手机游戏的非官方移植版。修复原版缺陷、优化画面和操作，部分游戏增加新内容。4 个游戏可以在浏览器里直接玩，另有 2 个刚开始移植。
